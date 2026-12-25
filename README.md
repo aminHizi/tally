@@ -6,7 +6,9 @@ Drop in the Excel or CSV exports from your till, web shop or invoicing. Tally sh
 quiet customers and unpaid invoices, and answers questions in plain English. It runs on your own computer
 and needs no AI. It also connects to a Postgres database.
 
-![The overview of the example shop: sales this month, the last 12 months, best sellers and customers](docs/overview.png)
+![Demo: two shop exports become an overview, questions are answered or refused, and a double count is avoided](docs/demo.gif)
+
+*The shop and its customers are made up, and loading waits are shortened. [Full-quality video](docs/demo.mp4), 68 seconds.*
 
 Most "chat with your data" tools ask a language model to write SQL. When the SQL is subtly
 wrong, the number still looks fine, and the person reading it can't tell. Tally is built so that
@@ -20,6 +22,8 @@ this is hard to do:
 4. **It works out the data model itself.** With several files or a database without documentation, it finds how
    the tables connect, shows its evidence, and asks only about real choices.
 5. **You can see the translation.** Every answer says how it was understood and shows its SQL.
+
+![The overview of the example shop: sales this month, the last 12 months, best sellers and customers](docs/overview.png)
 
 ## Run it
 
