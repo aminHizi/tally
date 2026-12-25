@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+*.egg-info/
+.env
+.bench-cache/
+dist/

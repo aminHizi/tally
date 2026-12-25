@@ -1,0 +1,15 @@
+TALLY
+
+1. Unzip the whole folder somewhere, for example in Documents.
+2. Double-click Tally.exe. A small black window opens, and Tally opens in your browser.
+3. Click "Choose files" and pick your Excel or CSV exports.
+
+To stop Tally, close the small black window.
+
+Windows may say "Windows protected your PC" the first time, because this program
+isn't signed by a registered publisher. If you got this folder from someone you
+trust, click "More info", then "Run anyway". If you aren't sure, ask them first.
+
+Your files stay on this computer. Tally keeps its own copy in the folder ".tally"
+inside your user folder, and "Delete" under "Your data" removes it. Anyone who can
+sign in to your Windows account can read that copy, as with any other file of yours.

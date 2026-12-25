@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tally</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22' fill='none' stroke='%230b7a55' stroke-width='2.4' stroke-linecap='round'><path d='M4 4v14M8.5 4v14M13 4v14M17.5 4v14M1.5 15 20.5 7'/></svg>">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header>
+  <button id="brand" class="brand" aria-label="Tally, back to the start page"><svg viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M4 4v14M8.5 4v14M13 4v14M17.5 4v14M1.5 15 20.5 7"/></svg>Tally</button>
+  <nav id="nav" hidden>
+    <button data-view="home">Overview</button>
+    <button data-view="ask">Ask</button>
+    <button data-view="data">Your data <span id="todo" class="count" hidden></span></button>
+    <button data-view="schema">Links</button>
+  </nav>
+  <span id="source" class="muted"></span>
+  <button id="settings" class="quiet small">Settings</button>
+  <button id="theme" class="quiet icon" aria-label="Switch between light and dark">
+    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg>
+  </button>
+</header>
+<main id="main"></main>
+<div id="live" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
+<dialog id="dialog"></dialog>
+<div id="tip" role="tooltip" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+[project]
+name = "tally-bi"
+version = "0.1.0"
+description = "Ask your database in plain English and get numbers you can check."
+requires-python = ">=3.13"
+dependencies = [
+  "duckdb>=2.0", "sqlglot>=30", "pydantic>=2.14", "pyyaml>=6",
+  "fastapi>=0.168", "uvicorn>=0.30", "anthropic>=2", "google-genai>=3", "httpx",
+  "rapidfuzz>=3", "openpyxl>=3.1", "python-multipart>=0.0.20", "keyring>=25",
+]
+
+[project.optional-dependencies]
+wren = ["wrenai>=0.19"]  # about 500 MB; only used together with an AI reader
+package = ["pyinstaller>=6"]
+dev = ["pytest>=8", "hypothesis>=6.100", "httpx", "httpx2", "ruff"]
+
+[project.scripts]
+tally = "tally.server:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["tally"]
+
+[tool.setuptools.package-data]
+tally = ["web/*", "web/fonts/*"]
+
+[tool.ruff]
+line-length = 150
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"bench/*" = ["E501", "E402"]  # reference SQL reads better on one line
+"tally/phrases.py" = ["E501"]
+"tally/shop.py" = ["E501"]  # the word patterns are easier to check on one line
+"tests/*" = ["B023", "E731", "E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
