@@ -260,6 +260,8 @@ pip install -e ".[dev]"
 pytest
 ```
 
+The WrenAI tests are skipped unless it is installed too: `pip install -e ".[dev,wren]"`.
+
 ## Limits
 
 - Without an AI, a word Tally doesn't know gets a refusal that names the word. Expect that for some everyday phrasings.

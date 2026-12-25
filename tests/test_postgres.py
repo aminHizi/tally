@@ -33,6 +33,7 @@ def test_same_answers_as_the_local_copy():
         x, y = a.ask(q), b.ask(q)
         assert x["status"] == "answer" and x["rows"] == y["rows"], q
     # SQL written by an AI goes through Wren to the same tables.
+    pytest.importorskip("wren", reason="WrenAI is optional")
     text = ("select t.channel, median(t.amount) as m, count(d.dispute_id) as n from transactions t "
             "left join (select tx_id, min(dispute_id) as dispute_id from disputes group by tx_id) d on d.tx_id=t.tx_id "
             "group by 1 order by 1")

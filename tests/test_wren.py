@@ -8,6 +8,8 @@ from tally.engine import Workspace
 from tally.model import Query, Sort
 from tally.wren import Rejected, Written
 
+pytest.importorskip("wren", reason="WrenAI is optional")
+
 
 @pytest.fixture(scope="module")
 def w():
