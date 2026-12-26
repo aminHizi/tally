@@ -17,6 +17,7 @@ UNUSED = ("wren", "wrenai", "pandas", "numpy", "pyarrow", "PIL", "matplotlib", "
 if __name__ == "__main__":
     PyInstaller.__main__.run([
         str(ROOT / "packaging" / "start.py"), "--name", "Tally", "--onedir", "--console", "--noconfirm", "--clean",
+        "--icon", str(ROOT / "packaging" / "tally.ico"),
         "--paths", str(ROOT), "--add-data", f"{ROOT / 'tally' / 'web'}:tally/web",
         "--collect-submodules", "keyring.backends", "--copy-metadata", "keyring",
         *(x for m in UNUSED for x in ("--exclude-module", m)),

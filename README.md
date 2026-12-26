@@ -1,3 +1,5 @@
+<img src="tally/web/logo.svg" alt="" width="72">
+
 # Tally
 
 Know how your business is doing, from the files you already have, with numbers you can check.
